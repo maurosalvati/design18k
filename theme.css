@@ -1,0 +1,6 @@
+:root{
+  --porcelana:#F4F5F7; --aco:#C3CAD6; --noite:#1B2333; --noite-2:#111725;
+  --ouro:#D9BE82; --ouro-escuro:#7A5F28; --branco:#fff;
+  --titulos:'Bodoni Moda',Georgia,serif; --texto:Figtree,system-ui,sans-serif;
+  --entrada:cubic-bezier(.16,1,.3,1);
+}

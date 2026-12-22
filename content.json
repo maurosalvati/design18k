@@ -1,0 +1,53 @@
+{
+  "dominio": "",
+  "marca": "DESIGN 18K",
+  "nome": "Design18k Joias",
+  "telefone": "(12) 99652-4038",
+  "whatsapp": "5512996524038",
+  "instagram": "https://www.instagram.com/design18k.caragua/",
+  "mapa": "https://maps.app.goo.gl/BdGZaV8xhqPviPBt8",
+  "mensagem_geral": "Olá! Vi o site e quero saber mais sobre as joias.",
+  "mensagem_peca": "Olá! Vi no site e quero saber sobre: ",
+  "nav": {"aliancas": "Alianças", "joias": "Joias", "loja": "A loja"},
+  "botao": "Falar no WhatsApp",
+  "seo": {
+    "index": {"titulo": "Design 18K Joias | Joalheria em Caraguatatuba", "descricao": "Joalheria no Serramar Shopping, em Caraguatatuba. Alianças, solitários, anéis, pulseiras, brincos e colares em ouro 18k e prata."},
+    "aliancas": {"titulo": "Alianças em Caraguatatuba | Design 18K Joias", "descricao": "Alianças e solitários em ouro 18k e prata na Design 18K, Serramar Shopping, Caraguatatuba. Peça o catálogo pelo WhatsApp."},
+    "privacidade": {"titulo": "Privacidade | Design 18K Joias", "descricao": "Como o site da Design 18K Joias trata os seus dados."},
+    "404": {"titulo": "Página não encontrada | Design 18K Joias", "descricao": "A página que você procura não existe."}
+  },
+  "abertura": {"selo": "Há 14 anos eternizando momentos", "titulo": "Uma volta inteira.", "texto": "Joalheria em Caraguatatuba: alianças e joias em ouro 18k e prata.", "role": "Role para girar"},
+  "giro": ["O pedido.", "O sim.", "Todos os dias depois."],
+  "pedido": {"grau": "90° · O pedido", "titulo": "A pedra que diz tudo", "texto": "Solitários e anéis em ouro 18k. Pedra central em gota ou o clássico redondo.", "botao": "Consultar solitários", "peca": "solitários", "img": "anel-gota", "alt": "Anel de ouro com pedra central em gota e duas pedras laterais"},
+  "sim": {"grau": "180° · O sim", "titulo": "Uma aliança não tem começo nem fim", "texto": "Em ouro 18k ou em prata, lisas, facetadas ou cravejadas.", "botao": "Ver alianças"},
+  "dias": {"grau": "270° · Todos os dias", "titulo": "Para usar e não tirar", "consultar": "Consultar"},
+  "pecas": [
+    {"nome": "Pulseiras de ouro", "texto": "Delicadas sozinhas, marcantes combinadas.", "img": "pulseiras", "alt": "Duas pulseiras de ouro, uma com esferas e outra de elos", "inteira": true},
+    {"nome": "Anel cravejado", "texto": "Pedras em toda a volta.", "img": "anel-aparador", "alt": "Anel de ouro cravejado em toda a volta"},
+    {"nome": "Colar ponto de luz", "texto": "Elegância em cada detalhe.", "img": "colar", "alt": "Colar de ouro com pingente ponto de luz"},
+    {"nome": "Brincos de argola", "texto": "Ouro trabalhado, do dia a dia à festa.", "img": "brincos-argola", "alt": "Par de argolas de ouro trabalhado em um expositor branco"},
+    {"nome": "Brinco de prata", "texto": "Infinito cravejado com gota.", "img": "brinco-prata", "alt": "Par de brincos de prata com infinito e gota"}
+  ],
+  "loja": {"grau": "A loja", "titulo": "Serramar Shopping", "endereco": "Pontal da Cruz, Caraguatatuba - SP, 11672-390", "horario": ["Segunda a sábado, das 10h às 22h", "Domingo, das 13h às 21h"], "botao": "Como chegar", "foto": "[COMPLETAR: foto real da loja]", "anos": 14, "anos_texto": "anos eternizando momentos"},
+  "faq_titulo": "Perguntas frequentes",
+  "faq": [
+    {"p": "Onde fica a Design 18K?", "r": "No Serramar Shopping, no bairro Pontal da Cruz, em Caraguatatuba - SP."},
+    {"p": "Qual é o horário de atendimento?", "r": "De segunda a sábado, das 10h às 22h. Aos domingos, das 13h às 21h."},
+    {"p": "Com quais materiais vocês trabalham?", "r": "Joias em ouro 18k e em prata."},
+    {"p": "Como consulto preço e disponibilidade?", "r": "Pelo WhatsApp (12) 99652-4038 ou direto na loja. Diga qual peça você viu no site."},
+    {"p": "Vocês também têm relógios e óculos?", "r": "Sim. Consulte os modelos disponíveis pelo WhatsApp."}
+  ],
+  "fim": {"titulo": "Comece a sua volta", "texto": "Conte o que você procura. A conversa começa no WhatsApp."},
+  "aliancas": {
+    "selo": "Alianças e solitários", "titulo": "Alianças em Caraguatatuba", "texto": "Na Design 18K, no Serramar Shopping, você encontra alianças e solitários em ouro 18k e prata.",
+    "pecas": [
+      {"nome": "Alianças e solitário em ouro", "texto": "Aliança facetada e solitário de aro duplo.", "img": "aliancas-ouro", "alt": "Aliança de ouro facetada ao lado de um solitário de aro duplo", "inteira": true},
+      {"nome": "Trio de anéis", "texto": "Aliança lisa, solitário e anel cravejado.", "img": "trio-prata", "alt": "Três anéis prateados: aliança lisa, solitário e anel cravejado", "inteira": true},
+      {"nome": "Anel Essência Atemporal", "texto": "Pedra em gota com duas pedras laterais, em ouro 18k.", "img": "anel-gota", "alt": "Anel de ouro com pedra central em gota", "inteira": true}
+    ],
+    "catalogo": {"titulo": "Alianças de prata 950", "texto": "Peça o catálogo completo e escolha o seu modelo com calma.", "botao": "Pedir catálogo", "peca": "catálogo de alianças de prata 950", "falta": "[COMPLETAR: modelos do catálogo]"}
+  },
+  "privacidade": {"titulo": "Privacidade", "paragrafos": ["Este site não tem formulários, cadastro nem cookies próprios.", "Ao tocar em um botão de WhatsApp, Instagram ou mapa, você sai do site e passa a valer a política de privacidade desse serviço.", "As fontes do site são carregadas do Google Fonts, que recebe o endereço IP do seu dispositivo.", "Dúvidas? Fale com a gente pelo WhatsApp (12) 99652-4038."]},
+  "erro": {"titulo": "Essa volta não existe", "texto": "A página que você procura saiu do lugar.", "botao": "Voltar ao início"},
+  "rodape": {"video": "Vídeo do anel girando: imagem ilustrativa, Karl Byron / Pexels.", "privacidade": "Privacidade"}
+}
